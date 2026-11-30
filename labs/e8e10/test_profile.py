@@ -93,6 +93,50 @@ class Student241250007Tests(unittest.TestCase):
             ]
             self.assertEqual(recipes_before, recipes_after)
 
+    def test_e10_rejects_patch_that_leaves_extra_header_missing(self):
+        from lab import validate
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            project = root / "project"
+            fixture(project)
+
+            main = project / "main.c"
+            main.write_text('#include "extra.h"\n' + main.read_text())
+            commit(project, "Add extra header")
+
+            report = scan(project)
+            report["findings"] = [
+                finding for finding in report["findings"]
+                if finding["type"] == "MISSING"
+                and finding["dependency"] == "config.h"
+            ]
+            candidate = root / "partial.patch"
+            candidate.write_text(patch(project, report)[0])
+            before = (project / "Makefile").read_bytes()
+
+            result = validate(project, candidate, root / "validation")
+
+            self.assertEqual(result["checks"], {
+                "patch_applies": True,
+                "build": True,
+                "test": True,
+                "header_change": True,
+                "no_missing": False,
+            })
+            self.assertFalse(result["accepted"])
+            self.assertTrue(result["rollback"])
+            self.assertTrue(result["source_unchanged"])
+            self.assertEqual((project / "Makefile").read_bytes(), before)
+
+            findings = json.loads(
+                (root / "validation/recheck.json").read_text()
+            )["findings"]
+            self.assertIn(
+                {"type": "MISSING", "target": "main.o", "dependency": "extra.h"},
+                findings,
+            )
+
 class Student241250008E8Tests(unittest.TestCase):
     def test_unknown_target_is_rejected_without_source_changes(self):
         from lab import run
@@ -330,5 +374,67 @@ class Student241250008E10Tests(unittest.TestCase):
             self.assertIn('VALUE 2', (evidence / 'sandbox/config.h').read_text())
             self.assertEqual(json.loads((evidence / 'validation.json').read_text()),
                              result)
+
+
+class Student241250011E10Tests(unittest.TestCase):
+    def test_invalid_compiler_option_rejects_candidate(self):
+        import difflib
+        import hashlib
+        from lab import validate
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            project = root / "sample"
+            fixture(project)
+
+            before = {
+                p.name: p.read_bytes()
+                for p in project.iterdir() if p.is_file()
+            }
+            original = (project / "Makefile").read_text()
+
+            changed = original.replace(
+                "main.o: main.c unused.h",
+                "main.o: main.c unused.h config.h",
+            ).replace(
+                "gcc $(CFLAGS) -c main.c",
+                "gcc -fstudent-invalid-option $(CFLAGS) -c main.c",
+            )
+
+            candidate = root / "compile-failure.patch"
+            candidate.write_text("".join(difflib.unified_diff(
+                original.splitlines(True),
+                changed.splitlines(True),
+                fromfile="a/Makefile",
+                tofile="b/Makefile",
+            )))
+
+            result = validate(project, candidate, root / "validation")
+
+            self.assertTrue(result["checks"]["patch_applies"])
+            self.assertNotIn("build", result["checks"])
+            self.assertIn("COMMAND_FAILED", result["error"])
+            self.assertFalse(result["accepted"])
+            self.assertTrue(result["rollback"])
+            self.assertTrue(result["source_unchanged"])
+
+            after = {
+                p.name: p.read_bytes()
+                for p in project.iterdir() if p.is_file()
+            }
+            self.assertEqual(after, before)
+
+            print("\n241250011 E10 compile-failure evidence:")
+            print(json.dumps({
+                "validation": result,
+                "source_files_unchanged": after == before,
+                "makefile_before_sha256": hashlib.sha256(
+                    before["Makefile"]
+                ).hexdigest(),
+                "makefile_after_sha256": hashlib.sha256(
+                    after["Makefile"]
+                ).hexdigest(),
+            }, ensure_ascii=False, indent=2))
+
 
 if __name__=='__main__':unittest.main()
