@@ -142,9 +142,12 @@ def execute(request, out, job_id=None):
                 raise Failure('FINDINGS_MISMATCH','Incremental/full object-target findings differ')
             md_envelope=stage('incremental-check',target_sha,current,[out/'incremental-report.json',out/'target-full/findings.json'])
         else:
-            # E11-B still consumes a fixed MD input, separately from A's live output.
+            # E13 handoffs pin the bytes received from A. Legacy local fixtures omit the hash.
             fixed=Path(request['fixed_report'])
-            envelope=json.loads(fixed.read_text(encoding='utf-8'))
+            if 'fixed_report_sha256' in request:
+                envelope=load_artifact(fixed, request['fixed_report_sha256'])
+            else:
+                envelope=json.loads(fixed.read_text(encoding='utf-8'))
             check_envelope(envelope,target_sha,'fixed-md')
             current=envelope['data']
             if current.get('commit') != target_sha:
