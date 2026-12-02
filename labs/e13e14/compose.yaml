@@ -43,6 +43,7 @@ services:
     <<: *common
     environment:
       E14_ROLE: draft
+      HOME: /tmp
       PYTHONDONTWRITEBYTECODE: "1"
     command: ["python3", "labs/e13e14/service.py"]
     ports: ["127.0.0.1:${E14_DRAFT_PORT:-18083}:8080"]
