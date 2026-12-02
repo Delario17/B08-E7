@@ -1,0 +1,13 @@
+{
+  "project": "B08 E13 E3 Demo",
+  "provenance_url": "https://github.com/Delario17/DevOps-Course-Assignment",
+  "provenance_base": "c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b",
+  "provenance_e12": "5348a9125827e1afcc79b2b2e51f78407b637b07",
+  "candidate_sha256": "9e34e5298cfdc71723ea34395b1126b86c83eba6e46320120dc40753363c85ca",
+  "repo": "/course/data/e13-b08-project/repo",
+  "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+  "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+  "candidate": "/course/data/e13-b08-project/candidate.Dockerfile",
+  "expected_output": "1",
+  "build_timeout": 600
+}
