@@ -49,9 +49,16 @@ jobs:
         run: |
           set -euo pipefail
           export E14_ROOT="$PWD" E14_IMAGE=course-e11e12:999999999
+          export E14_RUN_AS="$(id -u):$(id -g)" E14_DOCKER_GID="$(stat -c %g /var/run/docker.sock)"
           docker compose -f labs/e13e14/compose.yaml -p e14-ci up -d --wait
           python3 labs/e13e14/orchestrate.py --request data/integration-sample/e12.json --out work/ci-e14
           python3 labs/e13e14/scan_runtime_logs.py work/ci-e14
+      - name: Retain and scan service logs
+        if: always()
+        run: |
+          set -euo pipefail
+          export E14_ROOT="$PWD" E14_IMAGE=course-e11e12:999999999
+          mkdir -p work
           docker compose -f labs/e13e14/compose.yaml -p e14-ci logs --no-color > work/ci-e14-services.log
           python3 labs/e13e14/scan_runtime_logs.py work/ci-e14-services.log
       - name: Stop only this Compose project
