@@ -27,6 +27,8 @@
 
 四服务日志实际保存了本轮角色、job_id、trace_id、状态和 elapsed_ms。每个成功任务有 6 条角色处理记录（BuildChecker 3 次，其余各 1 次），四个角色全部出现且关联同一 trace；超时任务有 DRAFT FAILED / TIMEOUT 记录。核验明细见 service-log-verification.json，完整服务日志为 compose-services.log。
 
+远端证据打包曾遗漏 7 份 .gitignore，已建 Issue #23，在同一 PR 修正 E13/E14 工作流隐藏文件配置并重跑同一固定样例。此项影响离线证据完整性，未修改五阶段运行判定；修复前缺失清单已保留，修复后的全量字节核验及 CI 链接记录在提交索引。
+
 ## 受控故障与资源回收
 
 复制个人工程请求，将 build_timeout 设为 0.01，在新的输出目录实际调用四服务编排器。DRAFT 内层为 TIMED_OUT，HTTP 为 422 / TIMEOUT，外层为 FAILED，没有成功阶段。按任务目录检查时，无匹配 docker build 客户端、无本任务运行容器，未启动验证容器。
