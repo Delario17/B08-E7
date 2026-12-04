@@ -63,15 +63,15 @@ clean:
         repo / "main.c",
         """#include <stdio.h>
 #include "config.h"
-int helper(int sample);
-int main(void){printf("%d\\n",1+helper(SAMPLE));return 0;}
+int helper(int value);
+int main(void){printf("%d\\n",VALUE+helper(VALUE));return 0;}
 """,
     )
     write(
         repo / "helper.c",
         "int helper(int sample){return sample>7?1:0;}\n",
     )
-    write(repo / "config.h", "#define SAMPLE 7\n")
+    write(repo / "config.h", "#define VALUE 1\n")
     write(repo / "limits.h", "#define LIMIT 7\n")
     write(repo / "unused.h", "#define UNUSED 0\n")
     write(
@@ -101,17 +101,17 @@ with tempfile.TemporaryDirectory() as directory:
     project=pathlib.Path(directory)/'project'
     shutil.copytree(root,project,ignore=shutil.ignore_patterns('.git','app','*.o'))
     parameterized='#include "limits.h"' in (project/'helper.c').read_text()
-    cases=[(7,7,1),(9,7,2)]
+    cases=[(1,7,1),(9,7,10)]
     if parameterized:
-        cases += [(7,5,2),(4,5,1)]
-    for sample,limit,expected in cases:
-        (project/'config.h').write_text(f'#define SAMPLE {sample}\\n')
+        cases += [(7,5,8),(4,5,4)]
+    for value,limit,expected in cases:
+        (project/'config.h').write_text(f'#define VALUE {value}\\n')
         (project/'limits.h').write_text(f'#define LIMIT {limit}\\n')
         subprocess.run(['make','clean'],cwd=project,check=True,capture_output=True)
         subprocess.run(['make','app'],cwd=project,check=True,capture_output=True)
         actual=subprocess.check_output(['./app'],cwd=project,text=True).strip()
-        assert actual==str(expected),(sample,limit,actual,expected)
-        print(sample,limit,actual,'PASS')
+        assert actual==str(expected),(value,limit,actual,expected)
+        print(value,limit,actual,'PASS')
 """,
     )
 
@@ -137,7 +137,14 @@ int helper(int sample){return sample>LIMIT?1:0;}
         candidate,
         """FROM m.daocloud.io/docker.io/library/python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f
 WORKDIR /work
-RUN apt-get update && apt-get install -y --no-install-recommends build-essential && rm -rf /var/lib/apt/lists/*
+RUN sed -i \\
+      -e 's|https\\?://deb.debian.org/debian-security|https://mirrors.tuna.tsinghua.edu.cn/debian-security|g' \\
+      -e 's|https\\?://security.debian.org/debian-security|https://mirrors.tuna.tsinghua.edu.cn/debian-security|g' \\
+      -e 's|https\\?://deb.debian.org/debian|https://mirrors.tuna.tsinghua.edu.cn/debian|g' \\
+      /etc/apt/sources.list.d/debian.sources \\
+ && apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=3 update \\
+ && apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=3 install -y --no-install-recommends build-essential \\
+ && rm -rf /var/lib/apt/lists/*
 COPY main.c helper.c config.h limits.h unused.h Makefile ./
 RUN make app
 CMD ["./app"]

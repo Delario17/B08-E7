@@ -1,0 +1,23 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-08c63587375d497d927f61da2fe8e488",
+  "trace_id": "trace-48f7a3c7352647249bf3808bc11fb512",
+  "status": "FAILED",
+  "stages": [],
+  "error": {
+    "code": "COMMAND_FAILED",
+    "message": "git failed; see base-project-resolve.log"
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-08c63587375d497d927f61da2fe8e488/logs/base-project-resolve.log",
+      "sha256": "9b3fab22fc89a33cf7f4e9d08072e43f29c2999ed2af63b6e8417b2ce9d534b4",
+      "bytes": 32
+    },
+    {
+      "uri": "artifact://job-08c63587375d497d927f61da2fe8e488/request.json",
+      "sha256": "6770f6127504028f5b4c6d3949f2d3151e189b13ba28f63c9e1443aca3befe73",
+      "bytes": 299
+    }
+  ]
+}

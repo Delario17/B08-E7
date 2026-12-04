@@ -1,0 +1,9 @@
+{
+  "mode": "e11-a",
+  "repo": "/course/data/241250078-e13e14/repo",
+  "base": "d7a3700050c5b777fbea1e7cd56e9e7c5afcd4e6",
+  "target": "1daa044d35ee478fd04ed487360eb73a7a65d28b",
+  "candidate": "/course/data/241250078-e13e14/candidate.Dockerfile",
+  "expected_output": "1",
+  "build_timeout": 600
+}

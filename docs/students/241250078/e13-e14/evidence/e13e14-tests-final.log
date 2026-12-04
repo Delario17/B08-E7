@@ -1,0 +1,13 @@
+test_changed_inner_artifact_is_rejected (test_handoff.HandoffTests) ... ok
+test_live_a_report_becomes_b_input_with_provenance (test_handoff.HandoffTests) ... ok
+test_other_target_is_rejected (test_handoff.HandoffTests) ... ok
+test_duplicate_incremental_stage_is_rejected (test_student_241250078.Student241250078HandoffTests) ... ok
+test_uppercase_sha_is_not_treated_as_canonical_commit (test_student_241250078.Student241250078HandoffTests) ... ok
+test_valid_bytes_at_unexpected_stage_path_are_rejected (test_student_241250078.Student241250078HandoffTests) ... ok
+test_compose_output_must_be_under_work (test_student_241250078.Student241250078OrchestrationTests) ... ok
+test_course_path_cannot_escape_repository (test_student_241250078.Student241250078OrchestrationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK

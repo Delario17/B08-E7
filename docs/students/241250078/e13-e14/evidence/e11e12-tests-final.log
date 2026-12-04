@@ -1,0 +1,24 @@
+test_native_layout_and_new_target_keep_declared_dependencies (test_b08_e3.B08E3IntegrationTests) ... ok
+test_accept_current_report (test_contract.Contracts) ... ok
+test_api_rejects_repo_outside_data (test_contract.Contracts) ... ok
+test_artifact_uses_relative_uri_and_content_hash (test_contract.Contracts) ... ok
+test_changed_artifact_is_rejected (test_contract.Contracts) ... ok
+test_existing_evidence_not_overwritten (test_contract.Contracts) ... ok
+test_reject_failed_upstream (test_contract.Contracts) ... ok
+test_reject_old_commit (test_contract.Contracts) ... ok
+test_reject_schema (test_contract.Contracts) ... ok
+test_reject_wrong_artifact_kind (test_contract.Contracts) ... ok
+test_same_key_same_request_same_job (test_contract.Contracts) ... ok
+test_restart_preserves_completed_job_and_marks_interrupted_job (test_student_241250007.Student241250007Contracts) ... ok
+test_macro_repairs_both_missing_headers_and_preserves_recipes (test_student_241250008.Student241250008E11Tests) ... ok
+test_stale_embedded_commit_stops_before_repair (test_student_241250008.Student241250008E11Tests) ... ok
+test_valid_json_changed_after_manifest_is_rejected (test_student_241250008_e12.Student241250008E12Tests) ... ok
+test_worker_failure_is_persisted_and_idempotent_after_restart (test_student_241250008_e12.Student241250008E12Tests) ... ok
+test_mixed_double_md_preserves_variable_and_recipes (test_student_241250011_e11.Student241250011E11Tests) ... ok
+test_stale_outer_commit_stops_before_repair (test_student_241250011_e11.Student241250011E11Tests) ... ok
+test_idempotency_binding_survives_restart (test_student_241250078.Student241250078ContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.529s
+
+OK
