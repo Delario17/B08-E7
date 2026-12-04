@@ -1,0 +1,25 @@
+IMAGE=course-e11e12:241250078
+test_native_layout_and_new_target_keep_declared_dependencies (test_b08_e3.B08E3IntegrationTests.test_native_layout_and_new_target_keep_declared_dependencies) ... ok
+test_accept_current_report (test_contract.Contracts.test_accept_current_report) ... ok
+test_api_rejects_repo_outside_data (test_contract.Contracts.test_api_rejects_repo_outside_data) ... ok
+test_artifact_uses_relative_uri_and_content_hash (test_contract.Contracts.test_artifact_uses_relative_uri_and_content_hash) ... ok
+test_changed_artifact_is_rejected (test_contract.Contracts.test_changed_artifact_is_rejected) ... ok
+test_existing_evidence_not_overwritten (test_contract.Contracts.test_existing_evidence_not_overwritten) ... ok
+test_reject_failed_upstream (test_contract.Contracts.test_reject_failed_upstream) ... ok
+test_reject_old_commit (test_contract.Contracts.test_reject_old_commit) ... ok
+test_reject_schema (test_contract.Contracts.test_reject_schema) ... ok
+test_reject_wrong_artifact_kind (test_contract.Contracts.test_reject_wrong_artifact_kind) ... ok
+test_same_key_same_request_same_job (test_contract.Contracts.test_same_key_same_request_same_job) ... ok
+test_restart_preserves_completed_job_and_marks_interrupted_job (test_student_241250007.Student241250007Contracts.test_restart_preserves_completed_job_and_marks_interrupted_job) ... ok
+test_macro_repairs_both_missing_headers_and_preserves_recipes (test_student_241250008.Student241250008E11Tests.test_macro_repairs_both_missing_headers_and_preserves_recipes) ... ok
+test_stale_embedded_commit_stops_before_repair (test_student_241250008.Student241250008E11Tests.test_stale_embedded_commit_stops_before_repair) ... ok
+test_valid_json_changed_after_manifest_is_rejected (test_student_241250008_e12.Student241250008E12Tests.test_valid_json_changed_after_manifest_is_rejected) ... ok
+test_worker_failure_is_persisted_and_idempotent_after_restart (test_student_241250008_e12.Student241250008E12Tests.test_worker_failure_is_persisted_and_idempotent_after_restart) ... ok
+test_mixed_double_md_preserves_variable_and_recipes (test_student_241250011_e11.Student241250011E11Tests.test_mixed_double_md_preserves_variable_and_recipes) ... ok
+test_stale_outer_commit_stops_before_repair (test_student_241250011_e11.Student241250011E11Tests.test_stale_outer_commit_stops_before_repair) ... ok
+test_idempotency_binding_survives_restart (test_student_241250078.Student241250078ContractTests.test_idempotency_binding_survives_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.542s
+
+OK

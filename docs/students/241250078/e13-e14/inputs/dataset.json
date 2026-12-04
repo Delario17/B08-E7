@@ -1,0 +1,25 @@
+{
+  "student": "241250078",
+  "name": "孙博一",
+  "source": "B08 course-evolved C/Make sensor threshold project",
+  "base": "d7a3700050c5b777fbea1e7cd56e9e7c5afcd4e6",
+  "target": "1daa044d35ee478fd04ed487360eb73a7a65d28b",
+  "candidate_sha256": "76a779c5dae9755217c97e38a4100aea86a97dcddc0842d9ef31284169e41c6f",
+  "behavior_cases": [
+    "equal",
+    "above",
+    "lowered threshold",
+    "below"
+  ],
+  "intentional_dependency_faults": [
+    [
+      "main.o",
+      "config.h"
+    ],
+    [
+      "helper.o",
+      "limits.h"
+    ]
+  ],
+  "scope": "local B08 rehearsal; not partner A-group or teacher hidden acceptance"
+}
