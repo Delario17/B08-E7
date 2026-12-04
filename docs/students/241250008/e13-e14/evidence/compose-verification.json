@@ -1,0 +1,30 @@
+{
+  "e14-compose-sample": {
+    "status": "SUCCEEDED",
+    "job_id": "job-06d9eece390d47859c01e82d4cc9bff1",
+    "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676",
+    "schema_version": "e14-compose-1",
+    "artifact_count": 162
+  },
+  "e14-compose-own": {
+    "status": "SUCCEEDED",
+    "job_id": "job-fa3610ad56574d62a0f30170d178d011",
+    "trace_id": "trace-145f886216754712b4cc44fade1960a9",
+    "schema_version": "e14-compose-1",
+    "artifact_count": 176
+  },
+  "e14-compose-timeout": {
+    "status": "FAILED",
+    "job_id": "job-10f362d43ba8487c9746b1011779ce37",
+    "trace_id": "trace-2b80fe288f4047f1a801c23a3044fc63",
+    "schema_version": "e14-compose-1",
+    "artifact_count": 42
+  },
+  "e14-compose-recovered": {
+    "status": "SUCCEEDED",
+    "job_id": "job-02326a405dd84ab588e8f0ffab479e59",
+    "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1",
+    "schema_version": "e14-compose-1",
+    "artifact_count": 176
+  }
+}

@@ -1,0 +1,14 @@
+test_changed_inner_artifact_is_rejected (test_handoff.HandoffTests) ... ok
+test_live_a_report_becomes_b_input_with_provenance (test_handoff.HandoffTests) ... ok
+test_other_target_is_rejected (test_handoff.HandoffTests) ... ok
+test_correct_hash_with_wrong_byte_count_is_refused (test_student_241250008.PersonalHandoffBoundaries) ... ok
+test_data_commit_from_another_revision_is_refused_after_rehash (test_student_241250008.PersonalHandoffBoundaries) ... ok
+test_nested_artifact_from_another_job_is_refused (test_student_241250008.PersonalHandoffBoundaries) ... ok
+test_relative_traversal_is_refused_even_with_correct_hash (test_student_241250008.PersonalHandoffBoundaries) ... ok
+test_report_trace_from_another_task_is_refused_after_rehash (test_student_241250008.PersonalHandoffBoundaries) ... ok
+test_nonexistent_log_is_incomplete_not_clean (test_student_241250008.PersonalScannerBoundary) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.032s
+
+OK

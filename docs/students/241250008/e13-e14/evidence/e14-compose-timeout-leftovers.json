@@ -1,0 +1,15 @@
+{
+  "matching_build_clients": [],
+  "running_containers": [
+    "78cf05919efbb5b93651fa93378ebaea4306a691aa0c49f3bd4bc1c300b11b42 course-e11e12:241250008 Up 13 seconds (healthy)",
+    "44e0b4554200a00eb276c6fdc069222d362d396b7981ce52033c9f52d2d9b9e8 course-e11e12:241250008 Up 13 seconds (healthy)",
+    "0426b70117a6c07fe6bf1169d602ff3a64697c5b2841c1a5ed083fbe93ca5c81 course-e11e12:241250008 Up 13 seconds (healthy)",
+    "d28c6185260ff8775244708f6aa65a27710eb17662b94efdabc748e78140b2ec course-e11e12:241250008 Up 13 seconds (healthy)",
+    "32f2e1f8513fcead592d9e4f5a92d627fb430d1c644753fc25c9e5907569464a course-e11e12:241250007 Up 2 days",
+    "753579e08d63590c8a9d2044cc624add03d1605ceca1398e6c9a8015169ef9ef course-e11e12:241250078 Up 5 days"
+  ],
+  "task_image_tags": [
+    "e6-draft-replay:6c0832744e44439b9cbfa2fe505bcd43-1"
+  ],
+  "verify_container_started": false
+}

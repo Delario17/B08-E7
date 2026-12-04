@@ -1,0 +1,15 @@
+{
+  "student": "241250008",
+  "name": "盛浩宇",
+  "source": "course-evolved personally maintained sensor calibration exercise",
+  "upstream_e11_target": "4e3941a7f8c43fa9abed71ca266485489227b821",
+  "base": "644dc10a0bce76254d07a002cc7d36da9826c750",
+  "target": "831f65814d463cb7263d4097b774a6413cdb7368",
+  "candidate_sha256": "e3504428a64647cb533e5c83536540079585be4ab3c0dee97d0801d214b77ff4",
+  "limitation": "top-level main.c/helper.c explicit Make rules; local rehearsal, not A-group acceptance",
+  "source_changes": [
+    "calibration arithmetic with a clamp",
+    "new header dependency",
+    "four executable behavior cases"
+  ]
+}

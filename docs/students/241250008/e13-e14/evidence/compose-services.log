@@ -1,0 +1,54 @@
+mdfixer-1  | 127.0.0.1 - - [03/Dec/2026 07:58:29] "GET /health HTTP/1.1" 200 -
+mdfixer-1  | {"role": "mdfixer", "job_id": "job-06d9eece390d47859c01e82d4cc9bff1", "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676", "status": "SUCCEEDED", "elapsed_ms": 1184}
+mdfixer-1  | 172.23.0.1 - - [03/Dec/2026 07:58:33] "POST /v1/run HTTP/1.1" 200 -
+mdfixer-1  | 127.0.0.1 - - [03/Dec/2026 07:58:34] "GET /health HTTP/1.1" 200 -
+mdfixer-1  | {"role": "mdfixer", "job_id": "job-fa3610ad56574d62a0f30170d178d011", "trace_id": "trace-145f886216754712b4cc44fade1960a9", "status": "SUCCEEDED", "elapsed_ms": 1157}
+mdfixer-1  | 172.23.0.1 - - [03/Dec/2026 07:58:36] "POST /v1/run HTTP/1.1" 200 -
+mdfixer-1  | {"role": "mdfixer", "job_id": "job-02326a405dd84ab588e8f0ffab479e59", "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1", "status": "SUCCEEDED", "elapsed_ms": 1161}
+mdfixer-1  | 172.23.0.1 - - [03/Dec/2026 07:58:39] "POST /v1/run HTTP/1.1" 200 -
+mdfixer-1  | 127.0.0.1 - - [03/Dec/2026 07:58:40] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [03/Dec/2026 07:58:29] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-06d9eece390d47859c01e82d4cc9bff1", "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676", "status": "SUCCEEDED", "elapsed_ms": 298}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:32] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-06d9eece390d47859c01e82d4cc9bff1", "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676", "status": "SUCCEEDED", "elapsed_ms": 139}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:32] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:33] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-06d9eece390d47859c01e82d4cc9bff1", "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676", "status": "SUCCEEDED", "elapsed_ms": 190}
+buildchecker-1  | 127.0.0.1 - - [03/Dec/2026 07:58:34] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-fa3610ad56574d62a0f30170d178d011", "trace_id": "trace-145f886216754712b4cc44fade1960a9", "status": "SUCCEEDED", "elapsed_ms": 234}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:35] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-fa3610ad56574d62a0f30170d178d011", "trace_id": "trace-145f886216754712b4cc44fade1960a9", "status": "SUCCEEDED", "elapsed_ms": 187}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:35] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-fa3610ad56574d62a0f30170d178d011", "trace_id": "trace-145f886216754712b4cc44fade1960a9", "status": "SUCCEEDED", "elapsed_ms": 183}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:36] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-02326a405dd84ab588e8f0ffab479e59", "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1", "status": "SUCCEEDED", "elapsed_ms": 183}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:38] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-02326a405dd84ab588e8f0ffab479e59", "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1", "status": "SUCCEEDED", "elapsed_ms": 183}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:38] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-02326a405dd84ab588e8f0ffab479e59", "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1", "status": "SUCCEEDED", "elapsed_ms": 145}
+buildchecker-1  | 172.23.0.1 - - [03/Dec/2026 07:58:40] "POST /v1/run HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [03/Dec/2026 07:58:29] "GET /health HTTP/1.1" 200 -
+echecker-1      | {"role": "echecker", "job_id": "job-06d9eece390d47859c01e82d4cc9bff1", "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676", "status": "SUCCEEDED", "elapsed_ms": 40}
+echecker-1      | 172.23.0.1 - - [03/Dec/2026 07:58:32] "POST /v1/run HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [03/Dec/2026 07:58:34] "GET /health HTTP/1.1" 200 -
+echecker-1      | {"role": "echecker", "job_id": "job-fa3610ad56574d62a0f30170d178d011", "trace_id": "trace-145f886216754712b4cc44fade1960a9", "status": "SUCCEEDED", "elapsed_ms": 29}
+echecker-1      | 172.23.0.1 - - [03/Dec/2026 07:58:35] "POST /v1/run HTTP/1.1" 200 -
+echecker-1      | 172.23.0.1 - - [03/Dec/2026 07:58:38] "POST /v1/run HTTP/1.1" 200 -
+echecker-1      | {"role": "echecker", "job_id": "job-02326a405dd84ab588e8f0ffab479e59", "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1", "status": "SUCCEEDED", "elapsed_ms": 30}
+echecker-1      | 127.0.0.1 - - [03/Dec/2026 07:58:39] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [03/Dec/2026 07:58:29] "GET /health HTTP/1.1" 200 -
+draft-1         | {"role": "draft", "job_id": "job-06d9eece390d47859c01e82d4cc9bff1", "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676", "status": "SUCCEEDED", "elapsed_ms": 1400}
+draft-1         | 172.23.0.1 - - [03/Dec/2026 07:58:31] "POST /v1/run HTTP/1.1" 200 -
+draft-1         | {"role": "draft", "job_id": "job-fa3610ad56574d62a0f30170d178d011", "trace_id": "trace-145f886216754712b4cc44fade1960a9", "status": "SUCCEEDED", "elapsed_ms": 1408}
+draft-1         | 172.23.0.1 - - [03/Dec/2026 07:58:35] "POST /v1/run HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [03/Dec/2026 07:58:35] "GET /health HTTP/1.1" 200 -
+draft-1         | Traceback (most recent call last):
+draft-1         |   File "/course/labs/e13e14/service.py", line 132, in do_POST
+draft-1         |     result = run(data)
+draft-1         |   File "/course/labs/e13e14/service.py", line 47, in run
+draft-1         |     raise ValueError('DRAFT_' + result['status'] + ': ' + str(result.get('error')))
+draft-1         | ValueError: DRAFT_TIMED_OUT: Docker client command exceeded 0.01s
+draft-1         | {"role": "draft", "job_id": "job-10f362d43ba8487c9746b1011779ce37", "trace_id": "trace-2b80fe288f4047f1a801c23a3044fc63", "status": "FAILED", "error_code": "TIMEOUT", "elapsed_ms": 15}
+draft-1         | 172.23.0.1 - - [03/Dec/2026 07:58:37] "POST /v1/run HTTP/1.1" 422 -
+draft-1         | {"role": "draft", "job_id": "job-02326a405dd84ab588e8f0ffab479e59", "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1", "status": "SUCCEEDED", "elapsed_ms": 1154}
+draft-1         | 172.23.0.1 - - [03/Dec/2026 07:58:38] "POST /v1/run HTTP/1.1" 200 -

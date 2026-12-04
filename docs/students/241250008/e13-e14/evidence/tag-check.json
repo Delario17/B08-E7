@@ -1,0 +1,22 @@
+{
+  "remote": {
+    "exit": 0,
+    "stdout": "https://github.com/Delario17/B08-E7-to-the-end.git",
+    "stderr": ""
+  },
+  "head": {
+    "exit": 0,
+    "stdout": "be4b296e374aa4dfd13c95c67954a1e5b28c0118",
+    "stderr": ""
+  },
+  "local_tags": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "remote_tags": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

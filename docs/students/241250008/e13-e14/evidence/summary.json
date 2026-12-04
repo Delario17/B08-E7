@@ -1,0 +1,146 @@
+{
+  "student": "241250008",
+  "name": "盛浩宇",
+  "group": "B08",
+  "date": "2026-12-03",
+  "repository": "https://github.com/Delario17/B08-E7-to-the-end",
+  "implementation_base": "be4b296e374aa4dfd13c95c67954a1e5b28c0118",
+  "branch": "student/241250008/e13-e14",
+  "teaching_image_id": "sha256:4b8ea48c5ca9d0e80aab2962aa606b32f0a46b3d39638e7af5cfd639831326bf",
+  "dataset": {
+    "student": "241250008",
+    "name": "盛浩宇",
+    "source": "course-evolved personally maintained sensor calibration exercise",
+    "upstream_e11_target": "4e3941a7f8c43fa9abed71ca266485489227b821",
+    "base": "644dc10a0bce76254d07a002cc7d36da9826c750",
+    "target": "831f65814d463cb7263d4097b774a6413cdb7368",
+    "candidate_sha256": "e3504428a64647cb533e5c83536540079585be4ab3c0dee97d0801d214b77ff4",
+    "limitation": "top-level main.c/helper.c explicit Make rules; local rehearsal, not A-group acceptance",
+    "source_changes": [
+      "calibration arithmetic with a clamp",
+      "new header dependency",
+      "four executable behavior cases"
+    ]
+  },
+  "cross_group": "DEFERRED_TO_LEADER_BY_USER",
+  "teacher_hidden": "PENDING_TEACHER",
+  "formal_e13_gate": "PENDING_GROUP_ACCEPTANCE",
+  "release": "CANDIDATE_PENDING",
+  "runs": {
+    "c2": {
+      "status": "FAILED",
+      "job_id": "job-0f048eefbdeb42d4b8fd0885996c9fbe",
+      "trace_id": "trace-f961fe1c1c4c47018fdea56c4e082358",
+      "schema_version": "e11e12-1",
+      "artifact_count": 52,
+      "evidence_dir": "work/241250008-e13e14/c2",
+      "error": {
+        "code": "STALE_REPORT",
+        "message": "Report belongs to another commit"
+      },
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:4d2e435d47d6844e23f2762935e3d96d9f39d96bc20c0efced30d628760db536"
+    },
+    "c3": {
+      "status": "FAILED",
+      "job_id": "job-9192a0d17e634820bc9524a852afea3c",
+      "trace_id": "trace-927dcaaf395c40449185e654814648ee",
+      "schema_version": "e11e12-1",
+      "artifact_count": 52,
+      "evidence_dir": "work/241250008-e13e14/c3",
+      "error": {
+        "code": "ARTIFACT_HASH_MISMATCH",
+        "message": "Artifact content changed during transfer"
+      },
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:389263bbc5d7ec99e88c5076cde519dd5803e45650162539ef6ea2db341ebc5c"
+    },
+    "c4-timeout": {
+      "status": "FAILED",
+      "job_id": "job-dc9c980245a849d29c325e3983be1578",
+      "trace_id": "trace-2fa2e7c30166402a8ce16e9875fb5603",
+      "schema_version": "e11e12-1",
+      "artifact_count": 41,
+      "evidence_dir": "work/241250008-e13e14/c4-timeout",
+      "error": {
+        "code": "DRAFT_FAILED",
+        "message": "Docker client command exceeded 0.01s"
+      },
+      "draft_status": "TIMED_OUT",
+      "draft_image_id": null
+    },
+    "c7-failed": {
+      "status": "FAILED",
+      "job_id": "job-339c5791ee3c4125b7a420087af03b3d",
+      "trace_id": "trace-bf9448f664c04f998309e2a92c7c8afb",
+      "schema_version": "e11e12-1",
+      "artifact_count": 2,
+      "evidence_dir": "work/241250008-e13e14/c7-failed",
+      "error": {
+        "code": "COMMAND_FAILED",
+        "message": "git failed; see base-project-resolve.log"
+      }
+    },
+    "c7-recovered": {
+      "status": "SUCCEEDED",
+      "job_id": "job-5701e27e747b46b58af7b91de5685c5f",
+      "trace_id": "trace-7f7c73b491534df0a2235c0f0a3ab933",
+      "schema_version": "e11e12-1",
+      "artifact_count": 170,
+      "evidence_dir": "work/241250008-e13e14/c7-recovered",
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:a67e0d1717d27509f9497ae1b10b5bef379fa0ac199b9b73dba71fb8fb37dfd9"
+    },
+    "e14-single-sample": {
+      "status": "SUCCEEDED",
+      "job_id": "job-645f5624710442d58eed2970768dd93b",
+      "trace_id": "trace-23f604bcb66f4ad885a770a4faeb060b",
+      "schema_version": "e11e12-1",
+      "artifact_count": 156,
+      "evidence_dir": "work/241250008-e13e14/e14-single-sample",
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:eb2cc02ec1317baeaa76a9e20ec8abecad080593698ccc339275124d3b298b21"
+    },
+    "e14-compose-sample": {
+      "status": "SUCCEEDED",
+      "job_id": "job-06d9eece390d47859c01e82d4cc9bff1",
+      "trace_id": "trace-5a313ad371ac4a0d8c5eb40c04da3676",
+      "schema_version": "e14-compose-1",
+      "artifact_count": 162,
+      "evidence_dir": "work/241250008-e13e14/e14-compose-sample",
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:8d92765ebd09e7b3ce26732d5e697827ff91b4911969577aee604439f1304ca8"
+    },
+    "e14-compose-own": {
+      "status": "SUCCEEDED",
+      "job_id": "job-fa3610ad56574d62a0f30170d178d011",
+      "trace_id": "trace-145f886216754712b4cc44fade1960a9",
+      "schema_version": "e14-compose-1",
+      "artifact_count": 176,
+      "evidence_dir": "work/241250008-e13e14/e14-compose-own",
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:cc363629a7a0c5589dde873835455b55270944226a0c77c94093f0653e642cb8"
+    },
+    "e14-compose-timeout": {
+      "status": "FAILED",
+      "job_id": "job-10f362d43ba8487c9746b1011779ce37",
+      "trace_id": "trace-2b80fe288f4047f1a801c23a3044fc63",
+      "schema_version": "e14-compose-1",
+      "artifact_count": 42,
+      "evidence_dir": "work/241250008-e13e14/e14-compose-timeout",
+      "error": "draft HTTP 422: {\"status\": \"FAILED\", \"role\": \"draft\", \"error_code\": \"TIMEOUT\", \"error\": \"DRAFT_TIMED_OUT: Docker client command exceeded 0.01s\"}\n",
+      "draft_status": "TIMED_OUT",
+      "draft_image_id": null
+    },
+    "e14-compose-recovered": {
+      "status": "SUCCEEDED",
+      "job_id": "job-02326a405dd84ab588e8f0ffab479e59",
+      "trace_id": "trace-1bc5c6755b0646e09bae66e44d5722c1",
+      "schema_version": "e14-compose-1",
+      "artifact_count": 176,
+      "evidence_dir": "work/241250008-e13e14/e14-compose-recovered",
+      "draft_status": "SUCCEEDED",
+      "draft_image_id": "sha256:077896fec03381bac29235faa22b091a56b1a02e113e05ae0dadb1d7c60cf6fe"
+    }
+  }
+}
