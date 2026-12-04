@@ -1,0 +1,16 @@
+{
+  "failed": {
+    "status": "FAILED",
+    "job_id": "job-339c5791ee3c4125b7a420087af03b3d",
+    "trace_id": "trace-bf9448f664c04f998309e2a92c7c8afb",
+    "schema_version": "e11e12-1",
+    "artifact_count": 2
+  },
+  "recovered": {
+    "status": "SUCCEEDED",
+    "job_id": "job-5701e27e747b46b58af7b91de5685c5f",
+    "trace_id": "trace-7f7c73b491534df0a2235c0f0a3ab933",
+    "schema_version": "e11e12-1",
+    "artifact_count": 170
+  }
+}

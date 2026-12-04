@@ -1,0 +1,36 @@
+{
+  "first": {
+    "http": 202,
+    "body": {
+      "schema_version": "e11e12-1",
+      "job_id": "job-d5745aa5cc6b45e3b5d78a745a87e1d4",
+      "status": "QUEUED",
+      "idempotency_key": "241250008-e13-1796284689037776923",
+      "request_hash": "8095eca56f7815357fd62a3948213f8c2e0dcf12e68ef272764ed2ca44a9c115"
+    }
+  },
+  "repeat": {
+    "http": 202,
+    "body": {
+      "schema_version": "e11e12-1",
+      "job_id": "job-d5745aa5cc6b45e3b5d78a745a87e1d4",
+      "status": "RUNNING",
+      "idempotency_key": "241250008-e13-1796284689037776923",
+      "request_hash": "8095eca56f7815357fd62a3948213f8c2e0dcf12e68ef272764ed2ca44a9c115"
+    }
+  },
+  "conflict": {
+    "http": 409,
+    "body": {
+      "error": "IDEMPOTENCY_CONFLICT"
+    }
+  },
+  "final": {
+    "schema_version": "e11e12-1",
+    "job_id": "job-d5745aa5cc6b45e3b5d78a745a87e1d4",
+    "status": "SUCCEEDED",
+    "idempotency_key": "241250008-e13-1796284689037776923",
+    "request_hash": "8095eca56f7815357fd62a3948213f8c2e0dcf12e68ef272764ed2ca44a9c115",
+    "trace_id": "trace-49b5babcc6d94da69a0d7fe5b0968d3f"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "matching_build_clients": [],
+  "running_containers": [
+    "32f2e1f8513fcead592d9e4f5a92d627fb430d1c644753fc25c9e5907569464a course-e11e12:241250007 Up 2 days",
+    "753579e08d63590c8a9d2044cc624add03d1605ceca1398e6c9a8015169ef9ef course-e11e12:241250078 Up 5 days"
+  ],
+  "task_image_tags": [
+    "e6-draft-replay:946fb6dec17a4293b443456e9e77329c-1"
+  ],
+  "verify_container_started": false
+}

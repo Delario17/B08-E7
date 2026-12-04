@@ -1,0 +1,30 @@
+[
+  {
+    "run_id": "47064217678",
+    "declared": 162,
+    "verified": 155,
+    "missing": [
+      "base-project/.gitignore",
+      "baseline-full/project/.gitignore",
+      "draft-build/project/.gitignore",
+      "final-full/project/.gitignore",
+      "repair-work/validation/sandbox/.gitignore",
+      "target-full/project/.gitignore",
+      "target-project/.gitignore"
+    ]
+  },
+  {
+    "run_id": "47064123038",
+    "declared": 162,
+    "verified": 155,
+    "missing": [
+      "base-project/.gitignore",
+      "baseline-full/project/.gitignore",
+      "draft-build/project/.gitignore",
+      "final-full/project/.gitignore",
+      "repair-work/validation/sandbox/.gitignore",
+      "target-full/project/.gitignore",
+      "target-project/.gitignore"
+    ]
+  }
+]

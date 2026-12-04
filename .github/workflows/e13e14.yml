@@ -70,6 +70,9 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: e13e14-evidence-${{ github.run_id }}-${{ github.run_attempt }}
-          path: work/
+          include-hidden-files: true
+          path: |
+            work/
+            !work/**/.git/**
           if-no-files-found: warn
           retention-days: 14
